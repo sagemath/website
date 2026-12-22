@@ -23,5 +23,9 @@ $GIT fetch github
 $GIT checkout -B master
 $GIT reset --soft github/master # <- non destructive
 $GIT add -A -- .
+if $GIT diff --cached --quiet; then
+  echo "nothing changed, nothing to publish"
+  exit 0
+fi
 $GIT commit -m "auto publish `date -u --rfc-3339=seconds`"
 $GIT push github master -f

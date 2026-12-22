@@ -230,8 +230,9 @@ outxml.appendChild(outxml.createElement("locations"))
 out = outxml.firstChild
 
 comment = outxml.createComment(
-    "ATTENTION: DON'T EDIT THESE LOCATIONS. AUTOMATICALLY CREATED BY " +
-    sys.argv[0])
+    "Coordinates of the locations in contributors.xml. "
+    "Add missing ones by hand, see PUBLISHING.md. "
+    "Rewritten by scripts/geocode.py, which removes unused ones.")
 out.appendChild(comment)
 
 

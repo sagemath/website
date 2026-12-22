@@ -44,6 +44,16 @@ or with [uv](https://docs.astral.sh/uv/):
 
 Without a `.venv` directory, the `python3` in your `PATH` is used.
 
+Publishing
+----------
+
+Each push or merge to `master` is built and published automatically.
+See [PUBLISHING.md](PUBLISHING.md) for the details.
+
+**If you add a contributor with a `location`** to `conf/contributors.xml`,
+also add the coordinates to `conf/geocode.xml`. Otherwise, they don't show up on the map.
+[PUBLISHING.md](PUBLISHING.md#new-contributors-add-coordinates-for-the-map) explains how.
+
 Development
 -----------
 

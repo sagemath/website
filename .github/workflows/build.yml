@@ -1,9 +1,17 @@
 name: Build
 
+# Every push to master builds the website and publishes it, see PUBLISHING.md
+
 on:
   pull_request:
   push:
   workflow_dispatch:
+  schedule:
+    # daily, to pick up new publications and the current state of the mirrors
+    - cron: '17 4 * * *'
+
+permissions:
+  contents: read
 
 concurrency:
   # Cancel previous runs of this workflow for the same branch
@@ -28,4 +36,37 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: pip install -r requirements.txt
+      - name: Check for contributors without coordinates
+        # before "make", because that rewrites geocode.xml
+        run: python3 scripts/check_locations.py
       - run: make
+
+  publish:
+    needs: build
+    if: github.repository == 'sagemath/website' && github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    # holds the secret PUBLISH_DEPLOY_KEY, only available for the master branch
+    environment: publish
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install -r requirements.txt
+      - run: make
+      - name: Push to sagemath.github.io
+        env:
+          DEPLOY_KEY: ${{ secrets.PUBLISH_DEPLOY_KEY }}
+          GIT_SSH_COMMAND: ssh -i ${{ runner.temp }}/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=${{ runner.temp }}/known_hosts
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          (umask 077; printf '%s\n' "$DEPLOY_KEY" > "$RUNNER_TEMP/deploy_key")
+          # GitHub's public host key, see https://api.github.com/meta
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > "$RUNNER_TEMP/known_hosts"
+          bash publish.sh

@@ -1,5 +1,5 @@
 <locations>
-<!--ATTENTION: DON'T EDIT THESE LOCATIONS. AUTOMATICALLY CREATED BY scripts/geocode.py-->
+<!--Coordinates of the locations in contributors.xml. Add missing ones by hand, see PUBLISHING.md. Rewritten by scripts/geocode.py, which removes unused ones.-->
 <loc location="San Francisco, CA, USA" loclng="-122.4194155" loclat="37.7749295"/>
 <loc location="Dortmund, Germany" loclat="51.5135872" loclng="7.4652981"/>
 <loc location="Indian Institute of Technology, Kanpur, India" loclng="80.2329" loclat="26.5123388"/>

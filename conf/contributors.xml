@@ -8,6 +8,7 @@ contributor
  + name = full name
  - altnames = comma-separated list of alternate full names
  - location = something which returns the correct location when entered in maps.google.com
+              ATTENTION (humans and agents): a new location also needs its coordinates in geocode.xml, see PUBLISHING.md
  - work = university, institute, ...
  - description = <item>[;<item>]* ... delimiter ";" is converted into a break or list
  - url = webpage, when clicking on name; no need to provide github profile URL
