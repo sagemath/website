@@ -20,6 +20,10 @@
   name: James Madison University, VA, USA
   url: https://modular.math.jmu.edu/
 - active: true
+  cat: g
+  name: CICKU (CDN)
+  url: https://mirrors.cicku.me/sage/
+- active: true
   cat: na
   country: us
   flag: us
