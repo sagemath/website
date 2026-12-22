@@ -36,7 +36,7 @@ import os
 from os.path import join
 import sys
 import yaml
-import codecs
+import io
 
 # safeguard, don't run script two times at the same time
 # there is something very odd, probably nfs file system and
@@ -134,7 +134,7 @@ class Mirror(object):
         return x
 
 
-MIRRORS = [Mirror(**m) for m in yaml.load(codecs.open(MIRROR_YAML, "r", "utf8"), Loader=yaml.SafeLoader)]
+MIRRORS = [Mirror(**m) for m in yaml.load(io.open(MIRROR_YAML, "r", encoding="utf8"), Loader=yaml.SafeLoader)]
 
 TOTAL_NUMBER = len(MIRRORS)
 
@@ -189,7 +189,7 @@ def info(txt, width=127):
 
 def log(mirrors):
     ts = '%4s%2s%2s-%2s:%2s:%2s' % time.gmtime()[0:6]
-    with codecs.open(LOGFILE, 'a', "utf8") as f:
+    with io.open(LOGFILE, 'a', encoding="utf8") as f:
         f.write(ts)
         f.write(';')
         for m in sorted(mirrors, key=lambda x: x.name):
@@ -483,18 +483,18 @@ def publish(good, good_spkg, TS, best_mirror):
     global OUTPUT
     info('publishing')
     for t in TARGETS:
-        with codecs.open(t, 'w', "utf8") as F:
+        with io.open(t, 'w', encoding="utf8") as F:
             F.write(out)
         OUTPUT += 'published mirrorselector page to %s\n' % t
     for t in TARGETS_SPKG:
-        with codecs.open(t, 'w', "utf8") as F:
+        with io.open(t, 'w', encoding="utf8") as F:
             F.write(out_spkg)
         OUTPUT += 'published mirrorselector page for src/spkg to %s\n' % t
     for t in TARGETS_LIST:
-        with codecs.open(t, 'w', "utf8") as F:
+        with io.open(t, 'w', encoding="utf8") as F:
             F.write(out_list)
         OUTPUT += 'published mirror_list page to %s\n' % t
-    with codecs.open(OUTPUT_FILE, 'w', "utf8") as F:
+    with io.open(OUTPUT_FILE, 'w', encoding="utf8") as F:
         F.write(OUTPUT)
 
 
@@ -504,7 +504,7 @@ def metalink_helper(M):
     out = '\n'.join([' '.join([m.country, str(m.priority), ' % ', m.url]) for m in reversed(M)])
     out += '\n'
     for MF in METALINK_FILE:
-        with codecs.open(MF, 'w', "utf8") as F:
+        with io.open(MF, 'w', encoding="utf8") as F:
             F.write(out)
     global OUTPUT
     OUTPUT += out
@@ -513,7 +513,7 @@ def metalink_helper(M):
     # torrent.helper
     out = '\n'.join([m.url for m in M])
     for TF in TORRENT_FILE:
-        with codecs.open(TF, "w", "utf8") as F:
+        with io.open(TF, "w", encoding="utf8") as F:
             F.write(out)
     OUTPUT += out
 
@@ -524,7 +524,7 @@ def metalink_helper(M):
 if __name__ == '__main__':
     info('Mirror Management Script started %s' % time.asctime(time.gmtime()))
 
-    with codecs.open(MIRRORS_HTML, 'w', "utf8") as MH:
+    with io.open(MIRRORS_HTML, 'w', encoding="utf8") as MH:
         MH.write(mirrors_html())
     TS = fetch_timestamps()
     TS = extract_timestamps(TS)

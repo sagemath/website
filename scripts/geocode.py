@@ -18,7 +18,6 @@ import xml.dom.minidom as minidom
 from xml.dom.minidom import parse, parseString
 import os
 from os.path import join
-import codecs
 import sys
 try:  # python3
     from urllib.request import urlopen
@@ -350,7 +349,7 @@ print("file written to %s" % devmap_tmpl)
 # devmap.writexml(utils.UnicodeFileWriter(open(devmap_tmpl, "w")), newl="\n")
 # utils.delFirstLine(devmap_xml)
 
-with codecs.open(devmap_tmpl, "w", "utf8") as outf:
+with open(devmap_tmpl, "w", encoding="utf8") as outf:
     outf.write("{% macro number() %}" + str(nbContribs) + "{% endmacro %}")
     outf.write("{% macro places() %}" + str(nbPlaces) + "{% endmacro %}")
     outf.write("""{% macro devs() %}

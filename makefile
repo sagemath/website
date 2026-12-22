@@ -2,6 +2,9 @@
 
 ARGS ?= ""
 
+# use the local virtualenv, if there is one (see README.md)
+export PATH := $(CURDIR)/.venv/bin:$(PATH)
+
 MIRROR_FILES := scripts/mirror_list scripts/metalink.helper scripts/torrent.helper templates/all-mirrors.html templates/mirrorselector-src.html templates/mirrorselector.html
 
 default: clean render
@@ -12,7 +15,7 @@ clean:
 devmap: templates/devs.html
 
 templates/devs.html: conf/geocode.xml scripts/geocode.py conf/contributors.xml
-	python scripts/geocode.py
+	python3 scripts/geocode.py
 
 mirrors: $(MIRROR_FILES)
 
@@ -24,16 +27,16 @@ publications:
 	$(MAKE) -C publications
 
 render: mirrors publications devmap
-	python render.py $(ARGS)
+	python3 render.py $(ARGS)
 
 server:
 	cd www && python3 -m http.server 8181
 
 show:
-	python -c 'from webbrowser import open; open("http://127.0.0.1:8181/")'
+	python3 -c 'from webbrowser import open; open("http://127.0.0.1:8181/")'
 
 open:
-	python -c 'from webbrowser import open; open("./www/index.html")'
+	python3 -c 'from webbrowser import open; open("./www/index.html")'
 
 update:
 	git checkout master
@@ -44,10 +47,10 @@ style:
 	autopep8 -i -aaa -j -1 --ignore=E501 *.py scripts/*.py conf/*.py
 
 test:
-	python -m unittest discover
+	python3 -m unittest discover
 
 cont:
-	python cont.py
+	python3 cont.py
 
 publish: default
 	bash publish.sh

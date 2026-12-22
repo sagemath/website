@@ -5,6 +5,7 @@ src/old/
 *~
 .*.swp
 
+.venv/
 *.pyc
 *.out
 *.error

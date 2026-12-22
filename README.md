@@ -29,11 +29,20 @@ For example:
 
     git submodule foreach "git checkout master; git pull origin master"
 
-### Ubuntu Packages
+### Python Dependencies
 
-To get started on Ubuntu:
+Install the dependencies into a virtual environment in `.venv`.
+The `makefile` uses it automatically, there is no need to activate it:
 
-    sudo apt-get install -y pybtex python-jinja2 python-markdown python-yaml
+    python3 -m venv .venv    # on Ubuntu, this needs the package python3-venv
+    .venv/bin/pip install -r requirements.txt
+
+or with [uv](https://docs.astral.sh/uv/):
+
+    uv venv --python /usr/bin/python3 .venv
+    uv pip install --python .venv/bin/python -r requirements.txt
+
+Without a `.venv` directory, the `python3` in your `PATH` is used.
 
 Development
 -----------
