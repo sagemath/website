@@ -1,9 +1,9 @@
-release_date: "2026-09-28"
+release_date: "2026-12-23"
 sage: "SageMath"
 logo: "pix/logo_sagemath+icon_oldstyle.png"
-version: "10.10"
+version: "11.0"
 version_solaris_bin: None
-version_src: "10.10"
+version_src: "11.0"
 git: "https://github.com/sagemath/sage.git"
 git_website: "https://github.com/sagemath/website"
 webmaster_href: "mailto:harald+smo@schil.ly"

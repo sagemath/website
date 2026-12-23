@@ -8,7 +8,6 @@ contributor
  + name = full name
  - altnames = comma-separated list of alternate full names
  - location = something which returns the correct location when entered in maps.google.com
-              ATTENTION (humans and agents): a new location also needs its coordinates in geocode.xml, see PUBLISHING.md
  - work = university, institute, ...
  - description = <item>[;<item>]* ... delimiter ";" is converted into a break or list
  - url = webpage, when clicking on name; no need to provide github profile URL
@@ -288,10 +287,16 @@ Please keep the list in alphabetical order by last name!
  name="Spencer Bagley"
  github="rhinopotamus"/>
 <contributor
+ name="Roberto Bagnara"
+ github="RobertoBagnara"/>
+<contributor
  name="Jin-yeong Bak"/>
 <contributor
  name="Kirby Baker"
  trac="kbaker"/>
+<contributor
+ name="Connor Baker"
+ github="ConnorBaker"/>
 <contributor
  name="Varenyam Bakshi"/>
 <contributor
@@ -1747,6 +1752,9 @@ Please keep the list in alphabetical order by last name!
  location="Monterrey, NL, Mexico"
  trac="rolandog"/>
 <contributor
+ name="D. Zack Garza"
+ github="dzackgarza"/>
+<contributor
  name="Joanna Gaski"
  location="University of Washington, Seattle"
  trac="jgaski"/>
@@ -2466,6 +2474,12 @@ Please keep the list in alphabetical order by last name!
  url="https://whoami730.github.io/"
  github="whoami730"/>
 <contributor
+ name="Nupur Jain"
+ github="NupurJ"/>
+<contributor
+ name="Shubh Jain"
+ github="ShubhJain09"/>
+<contributor
  name="Amit Jamadagni"
  work="Student, Dept. Mathematics, BITS Pilani"
  location="Goa, India"
@@ -2584,6 +2598,9 @@ Please keep the list in alphabetical order by last name!
 <contributor
  name="Grayson Jorgenson"
  trac="gjorgenson"/>
+<contributor
+ name="Shubhankar Joshi"
+ github="Shubhankar-Joshi2489"/>
 <contributor
  name="Matthieu Josuat-Vergès"
  location="Université Paris-Est Marne-la-Vallée"
@@ -3209,6 +3226,9 @@ Please keep the list in alphabetical order by last name!
 <contributor
  name="Ethan Lin"/>
 <contributor
+ name="Maya Lin"
+ github="mayalinstem-hub"/>
+<contributor
  name="Richard Lindner"
  work="Technische Universität Darmstadt"
  location="Karolinenplatz 5, 64289 Darmstadt, Germany"
@@ -3373,6 +3393,9 @@ Please keep the list in alphabetical order by last name!
 <contributor
  name="Ivan Maidanski"
  github="ivmai"/>
+<contributor
+ name="Ayush Mainali"
+ github="AyushMainali123"/>
 <contributor
  name="Celine Maistret"/>
 <contributor
@@ -3665,6 +3688,9 @@ Please keep the list in alphabetical order by last name!
  description="algebraic geometry"
  github="mminzlaff"
  trac="minz"/>
+<contributor
+ name="Neerav Mishra"
+ github="itsnjstyle27"/>
 <contributor
  name="Rajat Mittal"/>
 <contributor
@@ -4736,6 +4762,9 @@ Please keep the list in alphabetical order by last name!
  trac="knsam"
  github="KPanComputes"/>
 <contributor
+ name="Matthew Samuel"
+ github="matthematics"/>
+<contributor
  name="Koen van de Sande"
  location="University of Amsterdam, Amsterdam"
  url="http://koen.me/research/"
@@ -5291,6 +5320,9 @@ Please keep the list in alphabetical order by last name!
  name="Nicolas Swanson"
  github="Nicswansonwaterloo"/>
 <contributor
+ name="Dennis Sweeney"
+ github="sweeneyde"/>
+<contributor
  name="Christopher Swenson"
  trac="swenson"
  github="swenson"/>
@@ -5529,6 +5561,9 @@ Please keep the list in alphabetical order by last name!
  url="http://www.unilim.fr/pages_perso/tristan.vaccon/englishhome.html"
  trac="TristanVaccon"/>
 <contributor
+ name="Atharva Vaish"
+ github="atharva-vaish240"/>
+<contributor
  name="Petru Valicov"
  trac="pvalicov"/>
 <contributor
@@ -5693,6 +5728,9 @@ Please keep the list in alphabetical order by last name!
  description="extensive feedback; PARI lib wrapping; use of his G5"
  github="RalphieBoy"
  trac="justin"/>
+<contributor
+ name="Alden Walker"
+ github="aldenwalker"/>
 <contributor
  name="Timothy Walsh"/>
 <contributor
@@ -6037,11 +6075,17 @@ Please keep the list in alphabetical order by last name!
  url="http://www.math.lsu.edu/~svanzwam/"
  trac="Stefan"/>
 <contributor
+ name="shikha bhadoria"
+ github="shikhabhadoria"/>
+<contributor
  name="ishika jain"
  github="ishikajain-234"/>
 <contributor
  name="Yossef moftah"
  github="Yossef-moftah-dev"/>
+<contributor
+ name="vaishali muddasani"
+ github="vaishali824"/>
 <contributor
  name="Sourabh singh"
  github="SouSingh"/>

@@ -1,0 +1,465 @@
+Sage 11.0 was released on 2026-12-23. It is available from:
+
+  * https://www.sagemath.org/download-source.html
+
+Sage (http://www.sagemath.org) is developed by volunteers and combines
+hundreds of open source packages.
+
+The following 72 people contributed to this release. Of those, 25 made
+their first contribution to Sage:
+
+  - Arix Eggink
+  - Ayush Mainali                       [First contribution]
+  - Atharva Vaish                       [First contribution]
+  - Alden Walker
+  - Antonio Rojas
+  - Brian Heckel
+  - Chenxin Zhong
+  - Connor Baker                        [First contribution]
+  - Dirk Stolle
+  - Dima Pasechnik
+  - David Coudert
+  - D. Zack Garza                       [First contribution]
+  - Dennis Sweeney                      [First contribution]
+  - Frederic Chapoton
+  - Francois Bissey
+  - Gonzalo Tornaria
+  - Giacomo Pope
+  - Harald Schilly                      [First contribution]
+  - Hakan Granath
+  - Hemant Nagar
+  - John Cremona
+  - John Palmieri
+  - Joshua Ganschow
+  - Jens-Erik Riedel
+  - Karl-Dieter Crisman
+  - Krzysztof Pudowski
+  - Kwankyu Lee
+  - Lorenz Panny
+  - Lennard Hofmann
+  - Luca De Feo
+  - Miguel Marco
+  - Matthew Samuel
+  - Mike Hansen                         [First contribution]
+  - Muhammet Dogukan Bingol
+  - Marc Culler
+  - Maya Lin                            [First contribution]
+  - Martin Rubey
+  - Michael Orlitzky
+  - Nils Bruin
+  - Nupur Jain                          [First contribution]
+  - Neerav Mishra                       [First contribution]
+  - Roberto Bagnara                     [First contribution]
+  - Shubh Jain                          [First contribution]
+  - Saksham Sharma
+  - Shubhankar Joshi                    [First contribution]
+  - Shriya Meenakshisundaram
+  - Sebastien Labbe
+  - Travis Scrimshaw
+  - Trevor Karn
+  - Trinh Quoc Anh
+  - Tobias Diez
+  - Volker Braun
+  - Vincent Macri
+  - Vincent Delecroix
+  - Vivek Dubey
+  - ishika jain
+  - shikha bhadoria                     [First contribution]
+  - vaishali muddasani                  [First contribution]
+  - @EliNaig                            [First contribution]
+  - @oroikono                           [First contribution]
+  - @copilot-pull-request-reviewer[bot]
+  - @bonnie365                          [First contribution]
+  - @Smruti0603                         [First contribution]
+  - @Chaitanya140904
+  - @juliannegrageda-create             [First contribution]
+  - @isharak7m                          [First contribution]
+  - @Alarraya                           [First contribution]
+  - @chatgpt-codex-connector[bot]
+  - @starnotes-xj
+  - @c-lameron                          [First contribution]
+  - @Julesfress                         [First contribution]
+  - @nakano0949-web                     [First contribution]
+
+Release manager: Volker Braun
+
+We merged 338 pull requests in this release.
+
+Merged in sage-11.0.beta0:
+
+#42729: Vincent Macri: Add number_of_divisors, moebius, and euler_phi as Integer methods [Reviewed by Chenxin Zhong]
+#42773: Vivek Dubey: Optimize is_cartesian_product with short_digraph and C arrays [Reviewed by Chenxin Zhong, David Coudert]
+#42783: Michael Orlitzky: src/sage/features/sagemath.py: remove xrefs to sagemath-foo packages [Reviewed by Frederic Chapoton]
+#42785: Chenxin Zhong: Guard power series square tests over unsupported rings [Reviewed by Travis Scrimshaw]
+#42790: Michael Orlitzky: src/sage/game_theory: remove obsolete "needs sage.foo" tags [Reviewed by Frederic Chapoton]
+#42802: Michael Orlitzky: Deprecate GLPK [Reviewed by David Coudert, Martin Rubey]
+#42804: Vincent Macri: Use LaTeX variable name for LaTeX output in function_field_polymod
+#42811: Arix Eggink: Added alias to_integer for lift [Reviewed by Vincent Macri]
+#42816: Lennard Hofmann: Fix Matroid.partition not covering entire groundset [Reviewed by Trevor Karn]
+#42822: Trevor Karn: Compute h_polynomial of poset via f_polynomial [Reviewed by Alden Walker, Frederic Chapoton]
+#42826: Frederic Chapoton: trigger some auto-refinement of categories for lattices [Reviewed by Martin Rubey]
+#42831: Vincent Macri: LaTeX representation in jacobian_morphism.py [Reviewed by Giacomo Pope]
+#42832: ishika jain: Fix Frobenius isogeny comparison [Reviewed by Lorenz Panny]
+#42834: Frederic Chapoton: removing some unused imports in various files [Reviewed by David Coudert]
+#42835: David Coudert: bump networkx to version 3.7 [Reviewed by Antonio Rojas]
+#42838: Muhammet Dogukan Bingol: graphs: fix the DFS-based initialization for digraphs with multiple edges [Reviewed by David Coudert]
+#42839: Muhammet Dogukan Bingol: graphs: use by_weight in edge_cut, multiway_cut and max_cut [Reviewed by David Coudert]
+#42841: David Coudert: Fix issue with the copy of vertex attributes in graphs
+#42846: Muhammet Dogukan Bingol: graphs: pack arborescences beyond the edge connectivity [Reviewed by David Coudert]
+#42853: Trevor Karn: Move -W flag in Mac OS X [Reviewed by Kwankyu Lee]
+#42864: : build(deps): bump astral-sh/setup-uv from 10.1.0 to 10.2.0 [Reviewed by Dima Pasechnik]
+#42868: Dima Pasechnik: Add Darwin 27 runner to macOS CI jobs
+#42379: Chenxin Zhong: groups/generic: make bsgs work with immutable matrix inputs
+
+Merged in sage-11.0.beta1:
+
+#41990: Michael Orlitzky: Add feature for eclib and deprecate mwrank [Reviewed by Tobias Diez]
+#42525: Michael Orlitzky: Refactor get_include_dirs() and tidy up config.py [Reviewed by Chenxin Zhong, Francois Bissey, Tobias Diez]
+#42528: Chenxin Zhong, Frederic Chapoton: Fix TypeError when displaying a lazily imported class
+#42657: Chenxin Zhong: Fix Pynac ownership bugs and compiler warnings [Reviewed by Dima Pasechnik]
+#42672: @starnotes-xj: Annotate element-returning methods of FiniteField (follow-up to #42670) [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42675: @starnotes-xj: Annotate return types of PowerSeriesRing, LaurentPolynomialRing and QuotientRing (follow-up to #42670) [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42706: Chenxin Zhong: Accelerate dense matrix LU decomposition with native backends
+#42710: Chenxin Zhong: Correctly round AA conversion to float
+#42724: ishika jain: Add type annotations to namespace package utilities [Reviewed by Vincent Macri]
+#42733: Michael Orlitzky: Simplify float -> rational conversion [Reviewed by Chenxin Zhong, Travis Scrimshaw]
+#42778: Michael Orlitzky: src/sage/misc: remove obsolete "needs sage.foo" tags [Reviewed by Tobias Diez]
+#42781: ishika jain: Add type annotations to sage.misc.map_threaded and sage.misc.flatten
+#42792: Michael Orlitzky: Cure some slow doctests
+#42805: @starnotes-xj: Add native twisted Edwards curves and Ed25519 protocol support [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42829: ishika jain: Add type annotations to sage.misc.trace
+#42830: ishika jain: Add type annotations to sage.misc.object_multiplexer
+#42842: Vincent Macri: Reduce F401 (unused import) ruff false positives [Reviewed by Frederic Chapoton]
+#42861: Ayush Mainali: Add type annotations to graph methods
+#42867: Vivek Dubey: Optimize is_polynomial using critical fixed points
+#42869: Dima Pasechnik: make sure the 176-vertex SRG construction uses no loops [Reviewed by David Coudert]
+#42870: Dima Pasechnik: fixes for papilo, dsdp, python-flint [Reviewed by Chenxin Zhong]
+#42871: Saksham Sharma: Expose backend column indices for MIP variables
+#42873: Antonio Rojas: Support pari 2.19 in sagelib
+#42874: Saksham Sharma: Accept Python float initial values in system RK4 solver
+#42876: Dima Pasechnik: Add a Hadamard matrix of order 2060 [Reviewed by Michael Orlitzky]
+#42879: Dima Pasechnik: Replace pkg_resources in system Python package checks
+#42881: Dima Pasechnik: Update lcalc to 2.2.2 [Reviewed by Michael Orlitzky]
+#42886: Frederic Chapoton: details in Ariki-Koike algebras
+#42888: Dima Pasechnik: Protect NTL coeff calls from PARI macro expansion [Reviewed by Michael Orlitzky]
+#42889: Dima Pasechnik: Update setuptools to 84.0.0
+
+Merged in sage-11.0.beta2:
+
+#42903: Muhammet Dogukan Bingol: graphs: Return no path in edge_disjoint_paths when the target is unreachable [Reviewed by David Coudert]
+#42908: Volker Braun: Fix three missing gsl dependencies for meson.build [Reviewed by Tobias Diez]
+#42911: Volker Braun: Remove the converter for old SageNB files [Reviewed by Dima Pasechnik, Frederic Chapoton, Karl-Dieter Crisman]
+#42912: Martin Rubey: improve (private method) docstring in species.py  [Reviewed by David Coudert]
+#42913: Vivek Dubey: Fix typo in discriminant for odd degree hyperelliptic models
+#42916: Frederic Chapoton: some details in growth.py [Reviewed by Martin Rubey]
+#42917: Frederic Chapoton: a few details about lists extensions in combinat [Reviewed by David Coudert]
+#42923: ishika jain: Add type annotations to sage.misc.defaults
+#42925: Michael Orlitzky: src/sage/repl/display/formatter.py: fix :meth: reference [Reviewed by David Coudert]
+#42927: Lorenz Panny: remove mention of nonexistent parameter "norm" in QuaternionOrder.two_sided_prime_ideals()
+#42930: Michael Orlitzky: Unsupport dollar sign LaTeX delimiters in docstrings
+#42931: Chenxin Zhong: Pin MPFI subproject to the 1.5.4 release [Reviewed by Tobias Diez]
+#42932: Chenxin Zhong: Fix Homebrew PARI dependency trust for macOS builds
+#42937: Vincent Macri: Bump/pin free-disk-space action version
+#42938: Vincent Macri: Fix violations of ruff C420 rule and enable enforcement in CI [Reviewed by David Coudert]
+#42945: @EliNaig: Correct decoder documentation
+#42946: ishika jain: Avoid repeated coefficient coercion in from_vector [Reviewed by Martin Rubey]
+#42947: David Coudert: Faster construction of the Johnson graph [Reviewed by Martin Rubey]
+#42948: Dima Pasechnik: ci: trust Sage Homebrew taps on macOS
+#42666: Vivek Dubey: Fix: Return empty set for conflicting constraints in IntegerVectors [Reviewed by Martin Rubey]
+#42833: ishika jain: Improve multivariate polynomial coefficient lookup [Reviewed by Martin Rubey]
+#42840: Martin Rubey: species/singleton substitution [Reviewed by Frederic Chapoton]
+#42887: Dima Pasechnik: Update GAP to 4.16.1 and its Semigroups dependencies
+#42890: Dima Pasechnik, Vincent Macri: Update cysignals to 1.13.1 and require Python 3.13
+#42902: Dima Pasechnik: Use the configured PARI installation when building cypari2
+#42904: Saksham Sharma: Ignore zero coefficients when detecting redundant MIP constraints
+#42905: Muhammet Dogukan Bingol: graphs: use by_weight in longest_path and longest_cycle [Reviewed by David Coudert]
+#42907: Volker Braun: Set explicit install name path on macOS primesieve [Reviewed by Dima Pasechnik]
+#42910: Antonio Rojas: Fix testing with sagemath_doc_html feature [Reviewed by Chenxin Zhong]
+
+Merged in sage-11.0.beta3:
+
+#42964: David Coudert: some care in the doctests of `src/sage/graphs/base/graph_backends.pyx` [Reviewed by Martin Rubey]
+#42965: David Coudert: some care in the doctests of `src/sage/graphs/base/sparse_graph.pyx` [Reviewed by Martin Rubey]
+#42969: Frederic Chapoton: some minor details in crystals [Reviewed by David Coudert]
+#42970: David Coudert: some care in the doctests of `src/sage/graphs/generators/classical_geometries.py` [Reviewed by Frederic Chapoton]
+#42978: Dirk Stolle: build/pkgs/libpng: update to 1.6.59
+#42980: Hakan Granath: Fix blocks_and_cut_vertices for graphs with non-integer vertices [Reviewed by David Coudert]
+#42982: Dima Pasechnik: Meson: reject incompatible eclib and fall back to 20250627
+#42987: @starnotes-xj: Annotate return types of bsgs and discrete_log_rho [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42989: @starnotes-xj: Annotate return types of continued_fraction and convergents [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42991: @starnotes-xj: Annotate PolynomialRing_generic.is_exact return type [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42992: @starnotes-xj: Annotate return types of graph disjoint union and cartesian power [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42993: @starnotes-xj: Annotate return types of LatexExpr concatenation operators [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42995: Vincent Macri: Remove unnecessary quotes from type annotations and enforce with linter
+#42998: Dima Pasechnik: Preload psutil before forking doctest workers on macOS
+#42315: @oroikono: Document non-determinism of conjugacy_classes_representatives() [Reviewed by Martin Rubey]
+#42564: Dima Pasechnik, Vivek Dubey: Add documentation on how to install optional packages [Reviewed by David Coudert]
+#42663: Dima Pasechnik, Vivek Dubey: Add RootSum support for symbolic calculus
+#42767: David Coudert: avoid using numpy in `graphs.RandomBipartite` [Reviewed by Frederic Chapoton]
+#42845: Martin Rubey: if possible, use tomlib to compute the table of marks and the conjugacy classes of subgroups [Reviewed by Dima Pasechnik]
+#42857: David Coudert: simplify random doctests in `static_sparse_graph.pyx` [Reviewed by Martin Rubey]
+#42893: Saksham Sharma: Prevent edge clipping in nearly collinear graph layouts [Reviewed by David Coudert]
+#42895: Michael Orlitzky, Shubh Jain: Make cached matrix results immutable
+#42922: Michael Orlitzky: src/sage/matrix/matrix2.pyx: don't pointlessly subdivide() [Reviewed by Shubh Jain]
+#42934: Michael Orlitzky: src/sage/tests/books/judson_abstract_algebra: remove repeat comments [Reviewed by Martin Rubey]
+#42939: @EliNaig: Fix argument type check in classical ciphers
+#42942: Shubhankar Joshi: Accept Python int in ZZ.quotient [Reviewed by Vincent Macri]
+#42950: @EliNaig: Fix binary_cubic_coefficients_from_invariants ignoring its input
+#42954: David Coudert: fix doctests of method flow
+#42959: Dima Pasechnik: Fix pathlib.Path cross-references in documentation
+#42960: Dima Pasechnik, Antonio Rojas: more Homebrew taps added - also for patched pari and cypari2 - bumped to 2.2.6
+#42962: David Coudert: some care in the doctests of `src/sage/graphs/base/boost_graph.pyx` [Reviewed by Martin Rubey]
+#42963: David Coudert: some care in the doctests of `src/sage/graphs/base/c_graph.pyx` [Reviewed by Martin Rubey]
+#42967: @Chaitanya140904, Martin Rubey: bijectionist: make value restrictions complain early [Reviewed by David Coudert]
+#42968: Dima Pasechnik: Correct and centralize bibliographic references [Reviewed by Martin Rubey, Michael Orlitzky]
+#42975: David Coudert: some care in the doctests of `src/sage/graphs/generators/*` [Reviewed by Martin Rubey]
+#42976: David Coudert: some care in the doctests of `src/sage/graphs/graph_decompositions/*` [Reviewed by Martin Rubey]
+#42977: Dima Pasechnik, Antonio Rojas: Fix tests with cypari 2.2.6 and pari 2.19
+#42949: Hemant Nagar: Fix: Automorphism group does not pass numcpus correctly [Reviewed by Martin Rubey]
+
+Merged in sage-11.0.beta4:
+
+#41626: Dima Pasechnik, Chenxin Zhong: Adjust OpenMP flags for macOS, weil_polynomials OpenMP support via meson [Reviewed by John Palmieri, Tobias Diez, Vincent Macri]
+#41886: David Coudert: test parameter `immutable` for most graph generators [Reviewed by Martin Rubey]
+#42940: Vincent Macri: Add fast path for Hess Jacobian comparisons [Reviewed by Kwankyu Lee]
+#42981: Vivek Dubey: Document known Maxima simplify_sum bug in symbolic_sum [Reviewed by Dima Pasechnik]
+#42983: Muhammet Dogukan Bingol: graphs: use by_weight in traveling_salesman_problem and hamiltonian_path [Reviewed by David Coudert]
+#42990: @starnotes-xj: Annotate return types across the elliptic curve hierarchy [Reviewed by Vincent Macri, @copilot-pull-request-reviewer[bot]]
+#42996: Vincent Macri: Enable use of from __future__ import annotations for ruff diagnostics
+#42999: @starnotes-xj: Add a return-type stub for sage.rings.rational.Rational [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43000: @starnotes-xj: Extend the Integer stub with return types for 78 high-use accessors [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43001: @starnotes-xj: Add a return-type stub for the univariate Polynomial base class [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43002: @starnotes-xj: Add a return-type stub for free module (vector) elements [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43004: @starnotes-xj: Add return-type stubs for the Matrix class family and the matrix factory [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43006: @starnotes-xj: Extend the finite field stubs: element_base, finite_field_base and four new element stubs [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43008: Dima Pasechnik: Use libgap for permutation-group socles [Reviewed by Frederic Chapoton]
+#43013: Volker Braun: GMP still fails with C23, backport more upstream patches
+#43021: Frederic Chapoton: pep cleanup in crystals [Reviewed by Martin Rubey]
+#43022: Dima Pasechnik: Fix arithmetic type assertions with ty 0.0.73
+#43024: Dima Pasechnik: CI: use Ubuntu 26.04 where system Python 3.13+ is needed
+#43027: David Coudert: add missing include directives for compiling with Clang 23 [Reviewed by Dirk Stolle]
+#43028: Michael Orlitzky: src/sage/rings/qqbar.py: implement complex appoximations using float() [Reviewed by Chenxin Zhong]
+#43031: Vincent Macri: Update minimum dependencies in accordance with SPEC 0 [Reviewed by Dima Pasechnik, Tobias Diez]
+#43032: Dima Pasechnik: doctest: select rpy2 ABI mode when available
+#43034: Dima Pasechnik, Vincent Macri: build/pkgs: update certifi and pip for the emSign CA security incident [Reviewed by Marc Culler]
+
+Merged in sage-11.0.beta5:
+
+#43040: Dima Pasechnik, Jens-Erik Riedel: Update meataxe to 1.0.3 and use upstream arithmetic table installation [Reviewed by Chenxin Zhong]
+#43041: David Coudert: expose networkx algorithm VF2++ for induced subgraphs search
+#43045: Volker Braun: Use the new m4ri interrupt function [Reviewed by Dima Pasechnik, @chatgpt-codex-connector[bot]]
+#43049: : ⬆️ Bump astral-sh/setup-uv from 10.2.0 to 10.3.2
+#43056: Dima Pasechnik: Update virtualenv to 21.14.13 and its dependencies [Reviewed by Chenxin Zhong]
+#43057: Martin Rubey: fricas: do not inject variables into the translator's namespace [Reviewed by Frederic Chapoton]
+#43060: Frederic Chapoton: fixing a few typos [Reviewed by Martin Rubey]
+#43063: Chenxin Zhong: Remove sage.cpython.atexit and use multiprocessing cleanup
+#43067: Dima Pasechnik: Update pillow to 13.0.0
+#43068: Dima Pasechnik: Update nbconvert to 7.17.2
+#43069: Dima Pasechnik: Update tornado to 6.6
+#43070: Dima Pasechnik: Update urllib3 to 2.8.0
+#43071: Dima Pasechnik: Update setuptools to 84.2.1
+#43072: Dima Pasechnik: Update filelock to 4.2.4
+#43074: Frederic Chapoton: a few typos of various kinds [Reviewed by David Coudert, Jens-Erik Riedel]
+#43075: Harald Schilly: Update sphinx to 9.2.0 [Reviewed by Dima Pasechnik]
+#42435: Chenxin Zhong: Support libgap conversion for general and relative number fields [Reviewed by Dima Pasechnik, Frederic Chapoton]
+#42956: Krzysztof Pudowski: S_unit_solver.py failing test fixed
+#42985: @starnotes-xj: Add Ed25519ctx and Ed25519ph signing and verification [Reviewed by Vincent Macri, David Coudert, @copilot-pull-request-reviewer[bot]]
+#42988: @starnotes-xj: Annotate return types of the matrix constructor helpers [Reviewed by @copilot-pull-request-reviewer[bot]]
+#42997: @EliNaig: Fix polynomial conversion when a variable has the same name as a base…
+#43005: Dima Pasechnik: CI: build Sage with Homebrew dependency bottles on Darwin 27
+#43007: @starnotes-xj: Add structure-cluster stubs (CategoryObject, Parent, ParentWithGens) and two matrix completions [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43009: @starnotes-xj: Annotate the return types of the public binomial and factorial functions [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43011: Dima Pasechnik: Retrieve GAP function documentation and help menus through libgap
+#43012: @starnotes-xj: Annotate three remaining small accessors (Primes, MatrixSpace.matrix_space, multiplicative_order) [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43016: @isharak7m: regular_sequence: do not modify the caller's inhomogeneities dict
+#43019: @starnotes-xj: Add fermat_factor to sage.rings.factorint [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43025: Frederic Chapoton: cython-lint fixes in function_field/ [Reviewed by Vincent Macri, David Coudert]
+#43026: Dima Pasechnik: Use Maxima's ECL library interface by default
+#43030: David Coudert: back port: generic NetworkX '<name>_layout' layouts
+#43035: Connor Baker: Make OutputBuffer._chmod_readonly work on read-only file systems [Reviewed by Frederic Chapoton]
+#43038: Dima Pasechnik: Fix Ruff type-only imports in finite ring checks [Reviewed by Frederic Chapoton]
+#43042: Frederic Chapoton: small detail in autgroup_can_label [Reviewed by David Coudert]
+#43048: Shubh Jain: Use the argument order of symbolic functions in `minimize` [Reviewed by Dima Pasechnik]
+#43052: Neerav Mishra: Raise ValueError instead of asserting in ModulesWithBasis coefficient
+
+Merged in sage-11.0.beta6:
+
+#43121: Michael Orlitzky: src/sage/crypto/ed25519.py: remove xref to nonexistent class
+#42828: Vivek Dubey: Add doctests and fix bugs in DiscreteProbabilitySpace [Reviewed by Travis Scrimshaw]
+#42837: Dennis Sweeney: Refactor Steenrod Squares
+#42897: Saksham Sharma: Generate self-contained logging backend doctests
+#42909: Saksham Sharma: Support Matplotlib stylesheet options in plot
+#42914: Saksham Sharma: Correct CVXOPT equality and bound handling
+#42919: Shubh Jain: Fix `CRT_basis` for moduli that are not pairwise coprime
+#42920: Dima Pasechnik: Make Sphinx a documentation dependency rather than a runtime requirement [Reviewed by Antonio Rojas, Tobias Diez]
+#42943: @Alarraya: Add function to compute the delta complex of complement of projective hypersurfaces [Reviewed by Miguel Marco, Volker Braun]
+#43003: Dima Pasechnik: Seed libgap for random-code generation and minimum-weight searches
+#43010: @starnotes-xj: Add a full-surface stub for sage.structure.element and fix the ring order declarations [Reviewed by @copilot-pull-request-reviewer[bot]]
+#43020: Dima Pasechnik, Vincent Macri: Fix type-only Factorization import in sage.arith.misc [Reviewed by David Coudert]
+#43036: Neerav Mishra: Allow multiplying an ideal of an order by a number field element on the left
+#43043: Martin Rubey: Exact products of factorials and gamma functions [Reviewed by @chatgpt-codex-connector[bot]]
+#43053: David Coudert: quotient graph from the modular decomposition of a graph
+#43061: Hakan Granath: Quit sage0 at the end of forker.py debugger doctests
+#43080: Dima Pasechnik: Fix CategoryObject type-only import lint failure [Reviewed by David Coudert]
+#43081: Frederic Chapoton: some cool typos fixed [Reviewed by David Coudert]
+#43083: Martin Rubey: FriCAS interface: pass interface elements by name, not printed form [Reviewed by Frederic Chapoton]
+#43085: @nakano0949-web: Add recursive construction for prime-power RBIBDs [Reviewed by David Coudert]
+#43087: Dima Pasechnik: ci: harden label synchronization for pull_request_target policies
+#43088: Dima Pasechnik: Fix IntegerVectorsModPermutationGroup caching for different domains [Reviewed by Martin Rubey]
+#43090: David Coudert: add method to compute the modular-width of a graph [Reviewed by Martin Rubey]
+#43093: Neerav Mishra: Link the titles in the PDF reference index to the PDF files
+#43096: ishika jain: Add type annotations to sage.misc.sh
+#43100: Dima Pasechnik, Antonio Rojas: Open online docs if they are not installed locally
+#43102: ishika jain: Add type annotations to sage.misc.unknown
+#43105: @EliNaig: Make period lattice basis with algorithm='pari' follow the documented convention
+#43110: Frederic Chapoton: some typing annotations in combinat, rings, schemes
+#43119: Roberto Bagnara: build/pkgs/ppl: use canonical project homepage [Reviewed by David Coudert]
+#42172: Shriya Meenakshisundaram: Initial Implementation of Supersymmetric Functions And Multiplicative Bases [Reviewed by Travis Scrimshaw]
+
+Merged in sage-11.0.beta7:
+
+#42769: Michael Orlitzky: src/sage/geometry/polyhedron/base7.py: fix tolerance typo [Reviewed by Chenxin Zhong]
+#43058: Chenxin Zhong, Frederic Chapoton: Replace weak reference APIs removed in Python 3.15 [Reviewed by Vincent Macri, @copilot-pull-request-reviewer[bot]]
+#43062: Chenxin Zhong: docker: Use Ubuntu Resolute for Docker Hub images
+#43082: Dima Pasechnik, Chenxin Zhong, @starnotes-xj, Hakan Granath: ci: gate builds and tests on one Python 3.14 lint job [Reviewed by Vincent Macri]
+#43094: Trinh Quoc Anh: Raise an error instead of crashing in floor division of Zmod(n) polynomials
+#43103: ishika jain: Add type annotations to sage.misc.element_with_label
+#43107: @EliNaig: Check that the point given to conic parametrization is on the conic
+#43109: Muhammet Dogukan Bingol: graphs: let subgraph work with unhashable edge labels [Reviewed by David Coudert, @chatgpt-codex-connector[bot]]
+#43111: Frederic Chapoton: more typing for is_* methods
+#43114: Neerav Mishra: Make the empty graph vertex transitive and ignore empty partition cells in is_vertex_transitive [Reviewed by David Coudert]
+#43115: @Smruti0603: Add return type annotations to License methods
+#43125: Dima Pasechnik: Update Matplotlib to 3.10.9 for pybind11 3.1 compatibility
+#43127: Martin Rubey: Avoid redundant checks when constructing molecular species [Reviewed by Frederic Chapoton]
+#43130: David Coudert: fix lint errors in `src/sage/topology/delta_complex.py` [Reviewed by Dima Pasechnik]
+#43131: Tobias Diez: Use np.bool instead of np.bool_ in numpy_util [Reviewed by David Coudert]
+#43132: Tobias Diez: Remove obsolete numpy 1.x / old pythran warning suppressions [Reviewed by David Coudert]
+#43134: Tobias Diez: Remove numpy version guards around legacy print options [Reviewed by David Coudert]
+#43135: Jens-Erik Riedel: Fix doctest in OEIS database interface [Reviewed by Martin Rubey]
+#43136: : build(deps): bump softprops/action-gh-release from 3.0.1 to 3.0.4 [Reviewed by Dima Pasechnik]
+#43138: Dima Pasechnik, David Coudert: Fix type annotations and Delta complex lint errors
+#43140: Martin Rubey: Structural computation of the associated series of lazy species
+#43142: Jens-Erik Riedel: Fix doctests which use the on-line database of block designs [Reviewed by David Coudert]
+#43145: Atharva Vaish: Fix eclib libtool linking
+#43147: Frederic Chapoton: cleanup of super_sf [Reviewed by Martin Rubey]
+#43148: David Coudert: avoid building edges by default in lex_BFS
+#43149: Dima Pasechnik: Use higher precision in the degree-100 affine numerical-points example
+#43150: Dima Pasechnik: Apply the OpenBLAS thread policy before direct doctest startup
+#43151: Dima Pasechnik: Make HiGHS doctests independent of solver solution choices
+#43152: Michael Orlitzky: Two small fixes for the no-eclib build
+#43154: Muhammet Dogukan Bingol: graphs: do not reject feasible packings in Roskind-Tarjan [Reviewed by David Coudert]
+
+Merged in sage-11.0.beta8:
+
+#41940: Chenxin Zhong: Remove legacy Cython compiler settings [Reviewed by Tobias Diez, @copilot-pull-request-reviewer[bot]]
+#42071: Michael Orlitzky: src/sage/topology: remove all "needs sage.foo" tags [Reviewed by Martin Rubey]
+#42073: Michael Orlitzky: src/sage/typeset: remove all "needs sage.foo" tags [Reviewed by Martin Rubey]
+#43015: Dima Pasechnik: Preserve host signal handlers when initializing libgap
+#43099: Neerav Mishra: Return 1 from multinomial() with no arguments
+#43112: Dima Pasechnik, Vincent Macri: Add support for Python 3.15 [Reviewed by @chatgpt-codex-connector[bot]]
+#43123: Maya Lin: Added sturm_bound to ell_rational_field.py and optimized is_isogenous [Reviewed by Vincent Macri, John Cremona]
+#43153: Michael Orlitzky: Add "needs eclib" tags
+#43156: Lorenz Panny: support passing 0 to CartesianProduct._element_constructor_()
+#43157: Lorenz Panny: tiny aliases in hyperelliptic Jacobians for compatibility with elliptic curves et al.
+#43159: David Coudert: fix a few compilation warnings with ntl
+#43160: Muhammet Dogukan Bingol: graphs: do not reject feasible packings in the spanning tree MILP [Reviewed by David Coudert]
+#43161: Antonio Rojas: Fix issues with HiGHS 1.16 [Reviewed by David Coudert]
+#43165: Antonio Rojas: Fix a test failure with pari 2.19.1 [Reviewed by Dima Pasechnik]
+#43168: Lorenz Panny: fix random sampling on hyperelliptic Jacobians over non-prime finite fields [Reviewed by Giacomo Pope]
+#43177: Dima Pasechnik: Document installing and developing Sage with Homebrew on Linux and macOS
+#43178: Tobias Diez: ci: display the status of all relevant workflows for releases [Reviewed by Dima Pasechnik]
+#43181: Lennard Hofmann: Fix build for pari 2.19.1
+#43182: Dima Pasechnik: build/pkgs/libhomfly: update to 1.05
+#43186: shikha bhadoria: Fix eccentricity return type independent of graph order and algorithm [Reviewed by David Coudert]
+#43187: shikha bhadoria: Reject non-monic Mumford u on hyperelliptic Jacobians [Reviewed by Lorenz Panny]
+#43190: Dima Pasechnik, Lennard Hofmann: Update cypari2 to the 2.2.9 PyPI release [Reviewed by Tobias Diez]
+#43191: vaishali muddasani: Add type annotations to LaTeX macro helpers [Reviewed by Dima Pasechnik, Tobias Diez]
+#43199: Muhammet Dogukan Bingol: graphs: do not convert Boost distances to the type of the first weight [Reviewed by David Coudert]
+#43210: Vivek Dubey: Fix is_isomorphic(..., isomorphism_maps=True) for non-monic defining polynomials [Reviewed by Frederic Chapoton]
+#43215: Vincent Macri: Faster coercion checks from number fields to integer and rational [Reviewed by Martin Rubey, @copilot-pull-request-reviewer[bot]]
+#42782: ishika jain: Fix sqrt(extend=True, all=True) silently returning [] for non-squares in Givaro finite fields [Reviewed by @EliNaig]
+#42820: Vivek Dubey: Fix DiscreteProbabilitySpace to accept any iterable domain [Reviewed by Travis Scrimshaw]
+#42918: Michael Orlitzky: Simplify rounding in AA [Reviewed by Chenxin Zhong]
+#42966: Dima Pasechnik: Convert the shared bibliography to BibTeX with standalone manual support [Reviewed by Tobias Diez]
+#43065: D. Zack Garza: Fix accumulated spinor subgroup generators
+#43167: Lorenz Panny: prevent infinite loop in .random_element() for pointless hyperelliptic curves [Reviewed by Giacomo Pope]
+#43171: Dima Pasechnik: CI: use the dataset import names in sagemath-deps bottles
+
+Merged in sage-11.0.beta9:
+
+#38759: Sebastien Labbe, Frederic Chapoton: Add method tikz (or latex_standalone) within combinat.crystals module
+#42926: Lorenz Panny: compute Minkowski bases for quaternion ideals [Reviewed by Luca De Feo]
+#42958: Lorenz Panny: make sure CVP enumeration is correct for non-full-rank lattices [Reviewed by Chenxin Zhong]
+#43179: Lorenz Panny: pairings on hyperelliptic Jacobians [Reviewed by Giacomo Pope]
+#43206: Lorenz Panny: fix pickling of hyperelliptic curves with a cached distinguished point [Reviewed by Frederic Chapoton]
+#43208: Vincent Macri: Label merge conflicts with CI
+#43221: : Add parameter types to temporary file helpers
+#43222: : Add types to find_library [Reviewed by Tobias Diez]
+#43224: shikha bhadoria: Compare enough partial quotients of periodic continued fractions
+#43225: shikha bhadoria: Keep the lightest parallel edge in multigraph minimum spanning trees [Reviewed by David Coudert]
+#43228: Frederic Chapoton: add some typing annotations in methods of polyhedra [Reviewed by David Coudert]
+#43230: Nils Bruin: Remove `:class:` reference to cysignals that Sphynx cannot resolve fr… [Reviewed by Frederic Chapoton]
+#43236: Frederic Chapoton: add more typing annotations in geometry/
+#43240: shikha bhadoria: Reject edgeless digraphs in is_cycle(directed_cycle=False) [Reviewed by David Coudert]
+#43241: Frederic Chapoton: add some typing annotations in elliptic curves
+#43243: Frederic Chapoton: some typing annotations in categories/ [Reviewed by Vincent Macri]
+#43244: Michael Orlitzky: src/sage/schemes/elliptic_curves/sha_tate.py: undo rebase error
+#43245: Vincent Macri: Run autotyping on src/sage/structure/
+#43246: Vivek Dubey: Add doctests for DiscreteRandomVariable core methods
+#43247: Vivek Dubey: Add doctests for expectation, variance, standard_deviation
+#43248: Vincent Delecroix: UCF pushouts for embedded number fields and AA [Reviewed by Michael Orlitzky]
+#43250: Martin Rubey: improve polydict
+#43253: Vivek Dubey: Add doctests for covariance and correlation
+#43259: Frederic Chapoton: typing in arith/misc.py [Reviewed by David Coudert]
+#43260: Frederic Chapoton: add some typing in combinat/
+#42694: Vivek Dubey: feat: add ML-KEM (Kyber) implementation [Reviewed by Vincent Macri, Brian Heckel, Chenxin Zhong]
+#42803: Frederic Chapoton, Mike Hansen: Speed up LLT spin polynomials: list valid ribbon strips directly, and cache subshapes [Reviewed by Travis Scrimshaw]
+#43183: Vincent Macri, Maya Lin, @juliannegrageda-create: New function for congruence modulo l on elliptic curves  [Reviewed by John Cremona]
+#43220: Dima Pasechnik: Add the missing equivariant rhombi for two-step flag puzzles [Reviewed by Frederic Chapoton, Matthew Samuel]
+
+Merged in sage-11.0.rc0:
+
+#43264: Michael Orlitzky: Refactor AA float approximation (again)
+#43271: Frederic Chapoton: add some annotations in tensor/
+#43273: Antonio Rojas: Fix test failures with gsl 2.9
+#43274: Antonio Rojas: Fix delsarte_bound_additive_hamming_space tests with PPL 2.0 [Reviewed by Dima Pasechnik]
+#43278: Vivek Dubey: Add doctests and fix docstrings for translation_* methods
+#43279: @bonnie365: Unify k-regular sequence notation in regular_sequence docstrings
+#43284: Michael Orlitzky: Remove two redundant (and thus confusing) doctest examples
+#42775: Antonio Rojas: Update tests for maxima 5.50
+#42896: Kwankyu Lee: Install logos in the sage jupyter kernel [Reviewed by Tobias Diez]
+#42901: Saksham Sharma: Respect drawing order in contour and region plots
+#42906: Saksham Sharma: Respect thickness in Farey fundamental domain tessellations
+#43046: Martin Rubey: Hypergeometric sum [Reviewed by @chatgpt-codex-connector[bot]]
+#43146: Dima Pasechnik, Joshua Ganschow: Add Bush's Orthogonal Array construction algorithm
+#43163: Dima Pasechnik, @Julesfress: Add elliptic curve Diffie-Hellman (ECDH) key exchange [Reviewed by Vincent Macri]
+#43175: Dima Pasechnik: CI: build Sage with uv and Homebrew bottles on x86-64 Ubuntu 26.04 [Reviewed by Tobias Diez]
+#43189: Jens-Erik Riedel: Fix doctests in the FindStat database interface
+#43192: : Fix iteration for GAP conjugacy classes in subgroups
+#43232: Dima Pasechnik: Discover BibTeX files automatically in Meson documentation builds [Reviewed by Nils Bruin, Tobias Diez]
+#43239: Nupur Jain: Fix index_set of the rank one colored permutation groups [Reviewed by Frederic Chapoton]
+#43252: Frederic Chapoton, @bonnie365: Add type annotations to dot2tex_utils.py helpers
+#43255: Dima Pasechnik: Preserve uncited documentation pages when bibliographies change [Reviewed by Tobias Diez]
+#43261: Frederic Chapoton: some typing annotations in dynamics/ [Reviewed by Vincent Macri]
+#43262: Vincent Macri: Bump Python version numbers in README.md [Reviewed by David Coudert]
+#43263: Dima Pasechnik, @c-lameron: Add hadamard 4792
+#43265: Muhammet Dogukan Bingol: graphs: support multiple edges and loops in Roskind-Tarjan [Reviewed by David Coudert]
+#43267: Frederic Chapoton: add some typing in asymptotic/ [Reviewed by David Coudert]
+
+Merged in sage-11.0.rc1:
+
+#43297: Dima Pasechnik: Bump action-gh-release to v3.0.5
+#43310: Vincent Macri: Update pplpy in uv.lock to fix Arch Linux build failure [Reviewed by Dima Pasechnik, Tobias Diez]
+#43334: Dima Pasechnik: Compare MPFI minimum endpoints numerically in the doctest
+#43336: Dima Pasechnik: Disable frozen modules for Homebrew doctests
+#43339: Vincent Macri: Include .pxi files in meson.build [Reviewed by Tobias Diez, @copilot-pull-request-reviewer[bot]]
+
+Merged in sage-11.0.rc2:
+
+#43270: Dima Pasechnik: Fix Netlify documentation previews for fork PRs [Reviewed by Vincent Macri, Tobias Diez]
+#43293: Chenxin Zhong: Prevent doctest workers from hanging during result delivery and cleanup [Reviewed by Dima Pasechnik]
+#43382: Gonzalo Tornaria: Use m4ri_sig_block() in matrix_gf2e_dense.pyx
+#43390: Martin Rubey: Revert gamma products
+#43397: Volker Braun: Increase the duration that we wait for interruption in gf2e
+
+Merged in sage-11.0:
